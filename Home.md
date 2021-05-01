@@ -12,3 +12,6 @@ Each team member is responsible for setting the use case for some of the new too
 
 # Documentation
 Each team member is responsible for documenting their work per task
+
+# Work flow
+https://github.com/jamiebuilds/git-workflow
