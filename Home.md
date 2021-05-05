@@ -16,13 +16,13 @@ Each team member is responsible for documenting their work per task
 ## Work flow
 https://github.com/jamiebuilds/git-workflow
 
-1. git pull
-1. git checkout -b `branch-name`
+1. `git pull`
+1. `git checkout -b <branch-name>`
 1. Do modifications
-1. add .
-1. commit
-1. write a nice commit message
-1. push
+1. `git add .`
+1. `git commit`
+1. Write a nice commit message
+1. `push`
 
 To modify the commit, with keeping the changeId:
-git commit --amend 
+`git commit --amend` 
